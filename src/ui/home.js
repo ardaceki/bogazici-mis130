@@ -3,6 +3,7 @@ import { modules, modes } from '../content/index.js';
 import { reveal } from '../motion.js';
 
 export function createHomeView() {
+  const homeTitle = document.title;
   let selectedModuleId = modules[0].id;
   let events;
   function destroy() {
@@ -11,7 +12,7 @@ export function createHomeView() {
   function render(moduleId = selectedModuleId) {
     destroy();
     selectedModuleId = moduleId;
-    document.title = 'MIS 130 — R Workshop';
+    document.title = homeTitle;
     query('#main').classList.remove('expanded');
     query('#sidebar-toggle').hidden = true;
     query('.results-pane').hidden = true;
