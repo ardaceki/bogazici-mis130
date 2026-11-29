@@ -163,7 +163,7 @@ directory, select the exact Node.js version from `.nvmrc`, and run:
 ```sh
 npm ci
 npm run build
-npm run verify:deployment -- https://mis130.site
+npm run verify:deployment -- https://mis130.bounum.tr/
 ```
 
 The verifier computes SHA-256 directly from the rebuilt `dist/` files and fetches

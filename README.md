@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mis130.site"><strong>Open the workshop ↗</strong></a>
+  <a href="https://mis130.bounum.tr/"><strong>Open the workshop ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="#quick-start">Run locally</a>
   &nbsp; · &nbsp;
@@ -115,7 +115,7 @@ version in `.nvmrc`:
 ```sh
 npm ci
 npm run build
-npm run verify:deployment -- https://mis130.site
+npm run verify:deployment -- https://mis130.bounum.tr/
 ```
 
 The verifier compares **every rebuilt static file** with the site's response,
@@ -154,7 +154,7 @@ Opening a coding exercise downloads R in the background. Code runs after you
 press **Run**. Each attempt recreates its workspace objects and task files and
 restores the initial R options. webR, Google Fonts, and the hosting provider
 receive the requests needed to serve the site. Read the
-[privacy page](https://mis130.site/privacy.html) for details.
+[privacy page](https://mis130.bounum.tr/privacy.html) for details.
 
 ## Credits and licence
 
