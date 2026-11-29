@@ -61,7 +61,7 @@ export async function verifyDeployment(address, directory) {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try {
     if (!process.argv[2])
-      throw new Error('Usage: npm run verify:deployment -- https://mis130.site');
+      throw new Error('Usage: npm run verify:deployment -- https://mis130.bounum.tr/');
     const results = await verifyDeployment(
       process.argv[2],
       fileURLToPath(new URL('../dist/', import.meta.url)),
